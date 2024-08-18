@@ -39,7 +39,7 @@ If `test` is missing, it defaults to `() => true`. Normally, each router must ha
 
 Scans the list of previously `add`ed destinations, in the order they were added.
 
-Skips all of them having the `[Router.TEST_MESSAGE]` method not returning `true` for `test (message)` call.
+Skips all of them having the `[Router.TEST_MESSAGE]` method not returning `true` for `[Router.TEST_MESSAGE] (message)` call.
 
 For the first non-skipped processor, `[Router.PROCESS_MESSAGE] (message)` is called and `undefined` is returned.
 
