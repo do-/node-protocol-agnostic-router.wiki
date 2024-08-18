@@ -21,7 +21,8 @@ This works as for Apache HTTP Server's [`<VirtualHost>`](https://httpd.apache.or
 | `finish` | Emitted by `close ()`
 
 # Methods
-## `add (destination)`
+## Final
+### `add (destination)`
 Registers a new child message processor and sets its `router` back reference. It must be an object with two synchronous methods:
 
 | Name | Required? | Description
@@ -33,15 +34,23 @@ The argument object is not required to inherit from any common ancestor. It may 
 
 If `test` is missing, it defaults to `() => true`. Normally, each router must have such a catch-all processor registered the last (as `switch`'s `default` clause): at least, to report errors on non-processed messages.
 
-## `listen ()`
-Doesn't actually start any listening process but checks all child processors: if `error` handler is not set, adds one to broadcast the error by emitting own `error` event.
-
-This method should be called from `super` in any derived router class.
-
-## `process (message)`
+### `process (message)`
 
 Scans the list of previously `add`ed processors, in the order they were added.
 
 Skips all of them having the `test` method not returning `true` for `test (message)` call.
 
 For the first non-skipped processor, `process (message)` is called and `undefined` is returned.
+
+## To override
+### `listen ()`
+Doesn't actually start any listening process but checks all child processors: if `error` handler is not set, adds one to broadcast the error by emitting own `error` event.
+
+Emits the `'start'` event.
+
+This method should be called from `super` in any derived router class.
+
+### `close ()`
+Removes all event handlers set by `listen` and emits the `'start'` event.
+
+This method should be called from `super` in any derived router class.
