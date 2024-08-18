@@ -1,10 +1,8 @@
-`Router` is an abstract synchronous message processor that hosts a list of _destination_ objects and forwards each incoming message to the first destination ready to accept it.
+`Router` is an abstract synchronous message processor.
 
-Think Apache HTTP Server's [`<VirtualHost>`](https://httpd.apache.org/docs/current/mod/core.html#virtualhost) with multiple [`<Location>`](https://httpd.apache.org/docs/current/mod/core.html#location)s. Or just a [`switch`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch) statement.
+Its sole function is to choose the right destination for a given an incoming message object and to forward it therein.
 
-Normally, _destinations_ should be [`JobSource`](JobSource) instances, though it's in no way enforced as of now.
-
-A single `Router` instance may simultaneously host `JobSource`s bound to different `Application`s. Think again `<VirtualHost>` with nested `<Location>`s having totally different [handlers](https://httpd.apache.org/docs/current/mod/core.html#sethandler) set.
+This works as for Apache HTTP Server's [`<VirtualHost>`](https://httpd.apache.org/docs/current/mod/core.html#virtualhost) with multiple [`<Location>`](https://httpd.apache.org/docs/current/mod/core.html#location)s. Or just a [`switch`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch) statement.
 
 `Router` intercepts both uncaught errors and unhandled `error` events from child processors and reemits them as its own `error` events.
 
