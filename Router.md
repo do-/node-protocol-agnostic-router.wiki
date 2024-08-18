@@ -1,6 +1,6 @@
 `Router` is an abstract synchronous message processor.
 
-Its sole function is to choose the right _destination_ for a given an incoming message and to forward it therein.
+Its sole function is to choose the right _destination_ for a given incoming message and to forward it therein.
 
 This works as for Apache HTTP Server's [`<VirtualHost>`](https://httpd.apache.org/docs/current/mod/core.html#virtualhost) with multiple [`<Location>`](https://httpd.apache.org/docs/current/mod/core.html#location)s. Or just a [`switch`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch) statement.
 
