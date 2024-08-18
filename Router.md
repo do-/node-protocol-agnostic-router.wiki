@@ -39,9 +39,9 @@ If `test` is missing, it defaults to `() => true`. Normally, each router must ha
 
 Scans the list of previously `add`ed processors, in the order they were added.
 
-Skips all of them having the `test` method not returning `true` for `test (message)` call.
+Skips all of them having the `[Router.TEST_MESSAGE]` method not returning `true` for `test (message)` call.
 
-For the first non-skipped processor, `process (message)` is called and `undefined` is returned.
+For the first non-skipped processor, `[Router.PROCESS_MESSAGE] (message)` is called and `undefined` is returned.
 
 ## To override
 ### `listen ()`
