@@ -1,8 +1,12 @@
 `Router` is an abstract synchronous message processor.
 
-Its sole function is to choose the right destination for a given an incoming message and to forward it therein.
+Its sole function is to choose the right _destination_ for a given an incoming message and to forward it therein.
 
 This works as for Apache HTTP Server's [`<VirtualHost>`](https://httpd.apache.org/docs/current/mod/core.html#virtualhost) with multiple [`<Location>`](https://httpd.apache.org/docs/current/mod/core.html#location)s. Or just a [`switch`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch) statement.
+
+_Destination_ objects are not forced to inherit from some base class, but they must implement two methods which names are `Router` provided [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)s:
+* `[Router.TEST_MESSAGE] (message)` returning `true` if the `message` is acceptable for processing;
+* `[Router.PROCESS_MESSAGE] (message)` actually processing the `message`.
 
 `Router` intercepts both uncaught errors and unhandled `error` events from child processors and reemits them as its own `error` events.
 
