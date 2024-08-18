@@ -1,4 +1,7 @@
-`HttpRouter` is a `doix` [Router](https://github.com/do-/node-doix/wiki/Router) that listens to some [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP) port, creates [HttpRequestContext](HttpRequestContext)s and forwards them to registered processors: normally, [WebService](WebService) or [HttpStaticSite](HttpStaticSite) instances.
+`HttpRouter` is a [Router](Router) that listens to some [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP) port, creates [HttpRequestContext](HttpRequestContext)s and forwards them to registered destinations.
+
+[HttpStaticSite](HttpStaticSite) is a reference implementation of such a destination.
+
 # Constructor
 
 ```js
