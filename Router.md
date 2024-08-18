@@ -6,6 +6,8 @@ This works as for Apache HTTP Server's [`<VirtualHost>`](https://httpd.apache.or
 
 `Router` intercepts both uncaught errors and unhandled `error` events from child processors and reemits them as its own `error` events.
 
+The lifecycle is tracked by the means of [`events-to-winston`](https://github.com/do-/node-events-to-winston/wiki).
+
 # Properties
 | Name  | Description
 | ----------| -------- | 
