@@ -10,7 +10,7 @@ Instances of this class are created by [HttpRouter](HttpRouter)s. To other piece
 | ----------| - 
 | `request` | the [`ClientRequest`](https://nodejs.org/docs/latest/api/http.html#http_class_http_clientrequest) to get parameters from
 | `response` | the [`ServerResponse`](https://nodejs.org/docs/latest/api/http.html#class-httpserverresponse) to write results to
-| `searchParams` | search parameters read from `request.url`, as an iterator over `[key, value]` pairs
+| `searchParams` | search parameters read from `request.url`, as an `Object`
 
 # Methods
 ## `getBodyAsString ()`
