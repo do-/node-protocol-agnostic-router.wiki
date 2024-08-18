@@ -20,9 +20,9 @@ _Destination_ objects are not forced to inherit from some base class, but they m
 # Events
 | Name  | Description
 | ----------| -------- | 
-| `start` | By convention, must be emitted at the end of `listen ()`
+| `start` | Emitted by `listen ()`
 | `error` | emitted when a processor throws an error or, being an event emitter itself, emits an `error` event that it doesn't handle
-| `finish` | By convention, must be emitted just after the router stopped receiving messages
+| `finish` | Emitted by `close ()`
 
 # Methods
 ## `add ({process, test})`
