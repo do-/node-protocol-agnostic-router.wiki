@@ -17,6 +17,7 @@ This works as for Apache HTTP Server's [`<VirtualHost>`](https://httpd.apache.or
 | Name  | Description
 | ----------| -------- | 
 | `start` | Emitted by `listen ()`
+| `data` | Emitted by `proccess ()`, the payload is `message`.
 | `error` | emitted when a processor throws an error or, being an event emitter itself, emits an `error` event that it doesn't handle
 | `finish` | Emitted by `close ()`
 
