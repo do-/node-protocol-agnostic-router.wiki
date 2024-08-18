@@ -9,7 +9,7 @@ This is a simplest HTTP server designed for local development, testing and some 
 # Constructor
 
 ```js
-const {HttpRouter, HttpStaticSite} = require ('doix-http')
+const {HttpRouter, HttpStaticSite} = require ('protocol-agnostic-router')
 
 const sts = new HttpStaticSite ({
     root: '~/my_site',
