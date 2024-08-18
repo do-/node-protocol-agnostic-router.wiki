@@ -37,7 +37,7 @@ If `test` is missing, it defaults to `() => true`. Normally, each router must ha
 
 ### `process (message)`
 
-Scans the list of previously `add`ed processors, in the order they were added.
+Scans the list of previously `add`ed destinations, in the order they were added.
 
 Skips all of them having the `[Router.TEST_MESSAGE]` method not returning `true` for `test (message)` call.
 
