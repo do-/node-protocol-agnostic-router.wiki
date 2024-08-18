@@ -51,6 +51,6 @@ Emits the `'start'` event.
 This method should be called from `super` in any derived router class.
 
 ### `close ()`
-Removes all event handlers set by `listen` and emits the `'start'` event.
+Removes all event handlers set by `listen` and emits the `'finish'` event.
 
 This method should be called from `super` in any derived router class.
