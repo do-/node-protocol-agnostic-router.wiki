@@ -43,6 +43,8 @@ Skips all of them having the `[Router.TEST_MESSAGE]` method not returning `true`
 
 For the first non-skipped processor, `[Router.PROCESS_MESSAGE] (message)` is called and `undefined` is returned.
 
+Throws an `Error` if all destinations were skipped.
+
 ## To override
 ### `listen ()`
 Doesn't actually start any listening process but checks all child processors: if `error` handler is not set, adds one to broadcast the error by emitting own `error` event.
