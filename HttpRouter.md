@@ -5,7 +5,7 @@
 # Constructor
 
 ```js
-const {HttpRouter} = require ('doix-http')
+const {HttpRouter} = require ('protocol-agnostic-router')
 
 const router = new HttpRouter ({
     listen: {port: 8000},
