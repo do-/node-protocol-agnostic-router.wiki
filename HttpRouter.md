@@ -1,6 +1,4 @@
-`HttpRouter` is a [Router](Router) that listens to some [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP) port, creates [HttpRequestContext](HttpRequestContext)s and forwards them to registered destinations.
-
-[HttpStaticSite](HttpStaticSite) is a reference implementation of such a destination.
+`HttpRouter` is a [Router](Router) that listens to some [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP) port and forwards incoming [response](https://nodejs.org/api/http.html#class-httpserverresponse) objects (including [requests](https://nodejs.org/api/http.html#class-httpclientrequest) as `.req` properties) to registered destinations.
 
 # Constructor
 
