@@ -1,0 +1,1 @@
+`SignalRouter` is a [Router](Router) that listens to
