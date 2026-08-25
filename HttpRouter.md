@@ -6,6 +6,8 @@
 const {HttpRouter} = require ('protocol-agnostic-router')
 
 const router = new HttpRouter ({
+    name: 'HTTP Endpoint',
+    logger: myLogger,    
     listen: {port: 8000},
 //  server: ...
 })
