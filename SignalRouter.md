@@ -46,7 +46,7 @@ router.listen ()
 | Name | Description
 | ----------| - 
 | `hander` | the signal handler function
-| `once` | it truthy, [`.once`](https://nodejs.org/docs/latest/api/events.html#emitteronceeventname-listener) will be used instead of [`.on`](https://nodejs.org/docs/latest/api/events.html#emitteroneventname-listener)
+| `once` | it [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy), [`.once`](https://nodejs.org/docs/latest/api/events.html#emitteronceeventname-listener) will be used instead of [`.on`](https://nodejs.org/docs/latest/api/events.html#emitteroneventname-listener)
 | `signal` | the signal name to listen to
 | `signals` | complete list of signal names (if used, overrides `signal`)
 
