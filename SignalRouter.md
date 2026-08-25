@@ -35,7 +35,8 @@ router.listen ()
 ## Options
 | Name | Description
 | ----------| - 
-| `listen` | options for the [`listen()`](https://nodejs.org/docs/latest/api/net.html#serverlistenoptions-callback) method. At least, the `port` should be set.
+| `hander` | a handler definition (overrides `handers`)
+| `handers` | a list of handler definitions
 | `logger` | a [winston](https://github.com/winstonjs/winston) logger
 | `name` | the name of this router to use in logs etc.
 | `server` | options for the server [construstor](https://nodejs.org/docs/latest/api/net.html#netcreateserveroptions-connectionlistener). May be omitted.
