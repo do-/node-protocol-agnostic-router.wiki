@@ -41,6 +41,15 @@ router.listen ()
 | `name` | the name of this router to use in logs etc.
 | `server` | options for the server [construstor](https://nodejs.org/docs/latest/api/net.html#netcreateserveroptions-connectionlistener). May be omitted.
 
+
+### `hander` options
+| Name | Description
+| ----------| - 
+| `hander` | the signal handler function
+| `once` | it truthy, `.once` will be used instead of `.on`
+| `signal` | the signal name to listen to
+| `signals` | complete list of signal names (if used, overrides `signal`)
+
 ## Events
 | Name | Description
 | ----------| - 
