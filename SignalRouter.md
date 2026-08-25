@@ -12,15 +12,18 @@ const router = new SignalRouter ({
     logger: myLogger,
     handler: {
         signals : ['SIGTERM', 'SIGINT', 'SIGBREAK'],
-        handler : myApp.shutdown (),
+        handler : myApp.onExit,
         once    : true
     },
 /* OR
     handlers: [
       {
-	signals : ['SIGTERM', 'SIGINT', 'SIGBREAK'],
-	handler : myApp.shutdown (),
-	once    : true
+        signal  : 'SIGPIPE'
+        handler : myApp.onBrokenPipe,
+      },
+      {
+        signals : ['SIGFPE', 'SIGSEGV']
+        handler : sig => console.log (sig + ' happened!'),
       },
     ],
 */
