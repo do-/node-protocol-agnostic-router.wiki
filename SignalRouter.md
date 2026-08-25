@@ -11,10 +11,11 @@ const router = new SignalRouter ({
     name: 'sig',
     logger: myLogger,
     handler: {
-	signals : ['SIGTERM', 'SIGINT', 'SIGBREAK'],
-	handler : myApp.shutdown (),
-	once    : true
+        signals : ['SIGTERM', 'SIGINT', 'SIGBREAK'],
+        handler : myApp.shutdown (),
+        once    : true
     },
+/* OR
     handlers: [
       {
 	signals : ['SIGTERM', 'SIGINT', 'SIGBREAK'],
@@ -22,6 +23,7 @@ const router = new SignalRouter ({
 	once    : true
       },
     ],
+*/
 })
 
 // add message processors here
