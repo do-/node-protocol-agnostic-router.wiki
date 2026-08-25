@@ -29,7 +29,5 @@ const router = new SignalRouter ({
 */
 })
 
-// add message processors here
-
 router.listen ()
 ```
