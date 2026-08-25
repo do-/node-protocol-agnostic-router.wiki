@@ -31,3 +31,24 @@ const router = new SignalRouter ({
 
 router.listen ()
 ```
+
+## Options
+| Name | Description
+| ----------| - 
+| `listen` | options for the [`listen()`](https://nodejs.org/docs/latest/api/net.html#serverlistenoptions-callback) method. At least, the `port` should be set.
+| `logger` | a [winston](https://github.com/winstonjs/winston) logger
+| `name` | the name of this router to use in logs etc.
+| `server` | options for the server [construstor](https://nodejs.org/docs/latest/api/net.html#netcreateserveroptions-connectionlistener). May be omitted.
+
+## Events
+| Name | Description
+| ----------| - 
+| `start` | emitted at the end of the `listen ()` method. [Tracker.LOGGING_DETAILS](https://github.com/do-/node-events-to-winston/wiki#details-declaration) have the `{listen}` format
+| `finish` | emitted at the end of the `close ()` method
+
+# Methods
+## `listen ()`
+Starts listening to system signals.
+
+## `close ()`
+This (formally) asynchronous method makes the router stop listening to system signals.
