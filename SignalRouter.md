@@ -59,7 +59,7 @@ router.listen ()
 
 # Methods
 ## `listen ()`
-Starts listening to system signals.
+Starts listening to system signals by setting up listeners according to the `handler[s]` configuration.
 
 ## `close ()`
-This (formally) asynchronous method makes the router stop listening to system signals.
+[Removes all listeners](https://nodejs.org/docs/latest/api/events.html#emitterremovealllistenerseventname) for configured signals (including those set otherwise)
