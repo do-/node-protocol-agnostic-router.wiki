@@ -53,7 +53,8 @@ router.listen ()
 ## Events
 | Name | Description
 | ----------| - 
-| `start` | emitted at the end of the `listen ()` method. [Tracker.LOGGING_DETAILS](https://github.com/do-/node-events-to-winston/wiki#details-declaration) have the `{listen}` format
+| `start` | emitted at the end of the `listen ()` method
+| `data` | emitted on each signal received
 | `finish` | emitted at the end of the `close ()` method
 
 # Methods
