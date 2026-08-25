@@ -63,6 +63,6 @@ Starts listening to system signals by setting up listeners according to the `han
 
 ## `close ()`
 This (nominally) asynchronous method:
-* [Removes all listeners](https://nodejs.org/docs/latest/api/events.html#emitterremovealllistenerseventname) for configured signals (including those set otherwise);
+* [removes all listeners](https://nodejs.org/docs/latest/api/events.html#emitterremovealllistenerseventname) for configured signals (including those set otherwise);
 * sets no-op handlers for them (to prevent double invocation of exit procedures);
 * emits the `'finish'` event.
